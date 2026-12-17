@@ -165,8 +165,4 @@ It raises alerts when a server goes down, CPU goes above a threshold, a disk is 
 
 ---
 
-## Notes for the report
-
-- Replace the placeholders on the report's title page (name, course, section, professor).
-- Passwords shown in the Zabbix screenshots are lab-only values; use your own strong password outside the lab.
-- The report describes the screenshots in the passive voice and answers the review questions.
+**Author**   :Dawit Nigus
